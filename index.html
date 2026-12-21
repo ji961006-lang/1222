@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>拒毒大冒險 3D</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.11.3/p5.min.js"></script>
+</head>
+<body>
+<div id="hud"></div>
+<div id="toolbar">
+  <button id="btn-review" type="button">📚 錯題 (R)</button>
+  <button id="btn-guide" type="button" style="display:none">🧭 指引: 關 (G)</button>
+  <button id="btn-pause" type="button">⏸ 暫停 (Esc)</button>
+</div>
+<canvas id="minimap" width="164" height="164"></canvas>
+<canvas id="traffic-canvas" width="960" height="580"></canvas>
+<div id="traffic-hud"></div>
+<div id="cross">＋</div>
+<div id="tip">點一下畫面鎖定視角並繼續遊戲</div>
+<div id="screen"><div id="card"></div></div>
+<script src="questions.js"></script>
+<script src="sketch.js"></script>
+</body>
+</html>
